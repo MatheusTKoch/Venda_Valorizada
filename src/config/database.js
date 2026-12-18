@@ -1,4 +1,3 @@
-/* eslint-disable no-undef */
 import { Sequelize } from "sequelize";
 
 const dbName = String(import.meta.MARIADB_DATABASE);

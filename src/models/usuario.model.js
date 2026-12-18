@@ -1,4 +1,3 @@
-/* eslint-disable no-undef */
 import { DataTypes } from "sequelize";
 import sequelize from "../config/database.js";
 // const DataTypes  = require('sequelize');
