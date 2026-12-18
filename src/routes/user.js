@@ -1,4 +1,3 @@
-/* eslint-disable no-undef */
 import express from "express";
 import Usuario from '../models/usuario.model.js';
 import bcrypt from 'bcrypt';

@@ -1,4 +1,3 @@
-/* eslint-disable no-undef */
 import './App.css';
 import { useState } from 'react';
 
